@@ -1,0 +1,2 @@
+multi selection after deleting leaves reference to item pointer that has been deleted if we multi select from bottom of the list.
+change selection to the very last item after deleting to stop null pointer references causing crash
